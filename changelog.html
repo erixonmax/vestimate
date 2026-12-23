@@ -12,11 +12,11 @@
       page_location: window.location.href
     });
 
-    // CTA + LemonSqueezy Tracking
+    // CTA + checkout tracking
     document.addEventListener('DOMContentLoaded', function() {
-      document.querySelectorAll('a[href*="lemonsqueezy.com"]').forEach(function(el) {
+      document.querySelectorAll('a[href*="buy.polar.sh"]').forEach(function(el) {
         el.addEventListener('click', function() {
-          gtag('event', 'checkout_click', { event_category: 'conversion', event_label: 'lemonsqueezy_checkout' });
+          gtag('event', 'checkout_click', { event_category: 'conversion', event_label: 'polar_checkout' });
         });
       });
 
